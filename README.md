@@ -54,10 +54,10 @@ More examples live in [aws-cloud-formation](https://github.com/namnh240795/aws-c
 
 ## Certifications & education
 
-[![AWS Cloud Quest: Cloud Practitioner](https://img.shields.io/badge/AWS%20Cloud%20Quest-Cloud%20Practitioner-FF9900?style=flat-square&labelColor=232F3E)](https://www.credly.com/badges/9149f12f-9a5c-4de1-afe3-380dab5760c7/public_url)
+[![AWS Cloud Quest: Cloud Practitioner](https://img.shields.io/badge/AWS%20Cloud%20Quest-Cloud%20Practitioner-FF9900?style=flat-square&labelColor=232F3E)](https://www.credly.com/badges/9149f12f-9a5c-4de1-afe3-380dab5760c7/public_url)&nbsp;
 [![AWS Skill Builder: course completion](https://img.shields.io/badge/AWS%20Skill%20Builder-course%20completion-2F6B4F?style=flat-square&labelColor=232F3E)](https://github.com/namnh240795/namnh240795/files/13577351/134_5_2878391_1701831404_AWS.Skill.Builder.Course.Completion.Certificate.pdf)
 
-**Hanoi University**
+**Education:** Hanoi University
 
 <p align="center">
   <sub>Found something useful? A star helps more people find it.</sub>
