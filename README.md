@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Nam Nguyễn — software engineer building mobile and web products with TypeScript, React Native, NestJS, and AWS">
+    <img src="assets/hero-light.svg" width="100%" alt="Nam Nguyễn — Chief Software Engineer at Hillridge, building cloud-native platforms for climate-resilient agriculture, digital insurance, and traceability">
   </picture>
 </p>
 
@@ -12,9 +12,25 @@
   <a href="https://github.com/namnh240795?tab=repositories"><img src="https://img.shields.io/badge/GitHub-repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories"></a>
 </p>
 
-## Hi, I'm Nam
+## About
 
-I'm a software engineer working across the TypeScript ecosystem: React and React Native on the product side, NestJS on the server, and AWS when it's time to ship. I like working from interface to infrastructure and turning the repeatable parts into tools others can use.
+I work across enterprise projects end to end—technical architecture, system design, development, integrations, and engineering delivery. I like turning complex business requirements into reliable, scalable systems that create measurable business value, and I'm most at home where software engineering, cloud architecture, and AI-assisted development meet.
+
+## Experience
+
+**Chief Software Engineer · [Hillridge](https://www.hillridge.com.au)**<br>
+*Aug 2022 – Present · Hanoi, Vietnam · Remote*
+
+I lead the architecture and delivery of cloud-based platforms for climate risk financing, agricultural insurance, and digital traceability. My work spans backend and frontend systems, cloud infrastructure, integrations, data platforms, and DevSecOps, partnering with product and domain teams across Australia and Southeast Asia.
+
+## What I work on
+
+| Focus | In practice |
+| :--- | :--- |
+| **Architecture & technical leadership** | System design across projects; distributed and event-driven architecture, APIs, integrations, scalability, observability, and engineering standards. |
+| **Web, mobile & backend** | TypeScript, React, Next.js, React Native, Node.js, NestJS, microservices, and REST APIs. |
+| **Cloud & engineering delivery** | AWS, CloudFormation, cloud-native architecture, Docker, GitHub Actions, CI/CD, and automated deployment pipelines. |
+| **AI-assisted development** | GenAI and AI-assisted engineering workflows that accelerate delivery, improve code quality, and raise productivity. |
 
 ## Selected open source
 
@@ -36,16 +52,12 @@ Pull request guardrails, packaged as GitHub Actions.
 
 More examples live in [aws-cloud-formation](https://github.com/namnh240795/aws-cloud-formation) and across [my repositories](https://github.com/namnh240795?tab=repositories).
 
-## Toolbox
-
-| Frontend | Backend | Cloud & delivery |
-| :--- | :--- | :--- |
-| TypeScript · JavaScript<br>React · React Native<br>Next.js · Svelte | NestJS · Node.js<br>Express · MongoDB · Firebase | AWS · Docker<br>Terraform · GitHub Actions |
-
-## Certifications & training
+## Certifications & education
 
 [![AWS Cloud Quest: Cloud Practitioner](https://img.shields.io/badge/AWS%20Cloud%20Quest-Cloud%20Practitioner-FF9900?style=flat-square&labelColor=232F3E)](https://www.credly.com/badges/9149f12f-9a5c-4de1-afe3-380dab5760c7/public_url)
 [![AWS Skill Builder: course completion](https://img.shields.io/badge/AWS%20Skill%20Builder-course%20completion-2F6B4F?style=flat-square&labelColor=232F3E)](https://github.com/namnh240795/namnh240795/files/13577351/134_5_2878391_1701831404_AWS.Skill.Builder.Course.Completion.Certificate.pdf)
+
+**Hanoi University**
 
 <p align="center">
   <sub>Found something useful? A star helps more people find it.</sub>

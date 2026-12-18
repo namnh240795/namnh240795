@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
-  <title>Nam Nguyễn — Software Engineer</title>
-  <desc>Portrait of Nam Nguyễn beside the words: I build mobile and web products with TypeScript, React Native, NestJS, and AWS.</desc>
+  <title>Nam Nguyễn — Chief Software Engineer at Hillridge</title>
+  <desc>Portrait of Nam Nguyễn beside the words: I build cloud-native platforms for climate-resilient agriculture, digital insurance, and traceability.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop stop-color="#FAFCFF"/>
@@ -53,21 +53,21 @@
   <circle cx="132" cy="147" r="65" stroke="url(#ring)" stroke-width="2.5"/>
 
   <!-- Introduction -->
-  <text x="228" y="103" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="600" letter-spacing="2.2" fill="#0F766E">SOFTWARE ENGINEER  /  OPEN SOURCE</text>
+  <text x="228" y="103" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="600" letter-spacing="2.2" fill="#0F766E">CHIEF SOFTWARE ENGINEER  /  HILLRIDGE</text>
   <text x="225" y="179" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2.3" fill="#0F172A">Nam Nguyễn</text>
-  <text x="228" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#334155">I build mobile and web products with TypeScript,</text>
-  <text x="228" y="250" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#334155">React Native, NestJS, and AWS.</text>
+  <text x="228" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#334155">I build cloud-native platforms for climate-resilient</text>
+  <text x="228" y="250" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#334155">agriculture, digital insurance, and traceability.</text>
 
   <!-- Skill chips -->
   <g>
       <rect x="228" y="276" width="116" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
       <text x="286.0" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">TypeScript</text>
-      <rect x="354" y="276" width="139" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
-      <text x="423.5" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">React Native</text>
-      <rect x="503" y="276" width="92" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
-      <text x="549.0" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">NestJS</text>
-      <rect x="605" y="276" width="68" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
-      <text x="639.0" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">AWS</text>
+      <rect x="354" y="276" width="194" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
+      <text x="451.0" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">Cloud Architecture</text>
+      <rect x="558" y="276" width="92" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
+      <text x="604.0" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">NestJS</text>
+      <rect x="660" y="276" width="68" height="36" rx="18" fill="#0891B2" fill-opacity="0.075" stroke="#0891B2" stroke-opacity="0.22"/>
+      <text x="694.0" y="300" text-anchor="middle" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500" fill="#155E75">AWS</text>
   </g>
 
   <!-- Code window -->
@@ -80,10 +80,10 @@
   <path d="M794 96H1118" stroke="#DDE8F3" stroke-opacity="1"/>
   <g>
       <text x="795" y="127" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#0369A1">const</tspan><tspan fill="#0F172A"> nam</tspan><tspan fill="#64748B"> = {</tspan></text>
-      <text x="795" y="151" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#1D4ED8">  role</tspan><tspan fill="#64748B">: </tspan><tspan fill="#B45309">"Software Engineer"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="795" y="175" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#1D4ED8">  stack</tspan><tspan fill="#64748B">: </tspan><tspan fill="#64748B">[</tspan></text>
-      <text x="795" y="199" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#64748B">    </tspan><tspan fill="#B45309">"TypeScript"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#B45309">"React Native"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="795" y="223" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#64748B">    </tspan><tspan fill="#B45309">"NestJS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#B45309">"AWS"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="795" y="151" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#1D4ED8">  role</tspan><tspan fill="#64748B">: </tspan><tspan fill="#B45309">"Chief Software Engineer"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="795" y="175" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#1D4ED8">  company</tspan><tspan fill="#64748B">: </tspan><tspan fill="#B45309">"Hillridge"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="795" y="199" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#1D4ED8">  stack</tspan><tspan fill="#64748B">: </tspan><tspan fill="#64748B">[</tspan></text>
+      <text x="795" y="223" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#64748B">    </tspan><tspan fill="#B45309">"TypeScript"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#B45309">"NestJS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#B45309">"AWS"</tspan><tspan fill="#64748B">,</tspan></text>
       <text x="795" y="247" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#64748B">  </tspan><tspan fill="#64748B">],</tspan></text>
       <text x="795" y="271" xml:space="preserve" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15" font-weight="500"><tspan fill="#64748B">};</tspan></text>
   </g>
